@@ -1,0 +1,1275 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Purina Kit &amp; Kaboodle - استثمار ذكي في صحة قطتك</title>
+    <style>
+      :root {
+        --primary-blue: #1e293b;
+        --dark-blue: #0f172a;
+        --primary-orange: #f97316;
+        --dark-orange: #ea580c;
+        --light-bg: #f8fafc;
+        --dark-text: #1f2937;
+        --white: #ffffff;
+        --gray-light: #f3f4f6;
+        --gray-medium: #6b7280;
+        --gray-dark: #374151;
+        --success-green: #10b981;
+        --footer-dark: #0f172a;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+        line-height: 1.6;
+        color: var(--dark-text);
+        background-color: var(--white);
+        direction: rtl;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      /* Header */
+      .header {
+        background: var(--white);
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+      }
+
+      .header-content {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 15px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo {
+        font-size: 24px;
+        font-weight: bold;
+        color: var(--primary-blue);
+      }
+
+      .nav {
+        display: flex;
+        gap: 30px;
+        list-style: none;
+      }
+
+      .nav a {
+        text-decoration: none;
+        color: var(--dark-text);
+        font-weight: 500;
+        transition: color 0.3s ease;
+      }
+
+      .nav a:hover {
+        color: var(--primary-orange);
+      }
+
+      /* Hero Section */
+      .hero {
+        background: linear-gradient(
+          135deg,
+          var(--primary-blue) 0%,
+          var(--dark-blue) 100%
+        );
+        color: var(--white);
+        padding: 60px 20px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 1;
+        max-width: 1100px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 50px;
+        align-items: center;
+      }
+
+      .hero-text {
+        text-align: right;
+      }
+
+      .badge {
+        display: inline-block;
+        background: var(--primary-orange);
+        color: var(--white);
+        padding: 8px 20px;
+        border-radius: 5px;
+        font-weight: bold;
+        font-size: 14px;
+        margin-bottom: 20px;
+      }
+
+      .hero h1 {
+        font-size: 42px;
+        font-weight: bold;
+        margin-bottom: 20px;
+        line-height: 1.3;
+      }
+
+      .hero p {
+        font-size: 20px;
+        margin-bottom: 30px;
+        opacity: 0.95;
+        line-height: 1.6;
+      }
+
+      .hero-buttons {
+        display: flex;
+        gap: 15px;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        margin-top: 30px;
+      }
+
+      .btn {
+        display: inline-block;
+        padding: 15px 35px;
+        border-radius: 10px;
+        text-decoration: none;
+        font-size: 18px;
+        font-weight: bold;
+        cursor: pointer;
+        border: none;
+        transition: all 0.3s ease;
+      }
+
+      .btn-primary {
+        background: var(--primary-orange);
+        color: var(--white);
+      }
+
+      .btn-primary:hover {
+        background: var(--dark-orange);
+        box-shadow: 0 5px 15px rgba(249, 115, 22, 0.4);
+      }
+
+      .btn-secondary {
+        background: var(--white);
+        color: var(--primary-blue);
+      }
+
+      .btn-secondary:hover {
+        background: var(--gray-light);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      }
+
+      .product-image-container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .hero-product-image {
+        width: 100%;
+        max-width: 450px;
+        height: auto;
+        border-radius: 15px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+      }
+
+      /* Features Section */
+      .features {
+        padding: 80px 20px;
+        background: var(--white);
+      }
+
+      .section-title {
+        text-align: center;
+        font-size: 40px;
+        font-weight: bold;
+        color: var(--dark-text);
+        margin-bottom: 50px;
+      }
+
+      .features-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+        max-width: 1100px;
+        margin: 0 auto;
+      }
+
+      .feature-card {
+        background: var(--white);
+        padding: 30px;
+        border-radius: 15px;
+        text-align: center;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        transition: all 0.3s ease;
+        border: 2px solid var(--gray-light);
+      }
+
+      .feature-card:hover {
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        border-color: var(--primary-orange);
+      }
+
+      .feature-icon {
+        font-size: 60px;
+        margin-bottom: 15px;
+      }
+
+      .feature-card h3 {
+        font-size: 22px;
+        color: var(--dark-blue);
+        margin-bottom: 10px;
+      }
+
+      .feature-card p {
+        color: var(--gray-medium);
+        font-size: 16px;
+      }
+
+      /* Product Details Section */
+      .product-details {
+        padding: 80px 20px;
+        background: var(--light-bg);
+      }
+
+      .details-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        align-items: center;
+        max-width: 1100px;
+        margin: 0 auto;
+      }
+
+      .details-text h2 {
+        font-size: 36px;
+        color: var(--dark-blue);
+        margin-bottom: 20px;
+      }
+
+      .details-text p {
+        font-size: 18px;
+        color: var(--gray-dark);
+        margin-bottom: 25px;
+        line-height: 1.8;
+      }
+
+      .benefits-list {
+        list-style: none;
+      }
+
+      .benefits-list li {
+        padding: 12px 0;
+        font-size: 17px;
+        color: var(--gray-dark);
+        position: relative;
+        padding-right: 30px;
+      }
+
+      .benefits-list li::before {
+        content: "✓";
+        position: absolute;
+        right: 0;
+        color: var(--success-green);
+        font-weight: bold;
+        font-size: 20px;
+      }
+
+      .details-image {
+        background: var(--white);
+        border-radius: 20px;
+        padding: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+      }
+
+      .details-product-image {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        transition: transform 0.3s ease;
+      }
+
+      .details-product-image:hover {
+        transform: none;
+      }
+
+      /* Pricing Section */
+      .pricing {
+        padding: 80px 20px;
+        background: var(--white);
+      }
+
+      .pricing-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 40px;
+        max-width: 900px;
+        margin: 0 auto;
+      }
+
+      .pricing-card {
+        background: var(--white);
+        border-radius: 20px;
+        padding: 40px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease;
+        border: 3px solid var(--gray-light);
+        position: relative;
+      }
+
+      .pricing-card:hover {
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+      }
+
+      .pricing-card.featured {
+        border-color: var(--primary-orange);
+        background: linear-gradient(135deg, #fff 0%, #fff9f5 100%);
+      }
+
+      .pricing-card.featured::before {
+        content: attr(data-badge);
+        position: absolute;
+        top: -15px;
+        right: 20px;
+        background: var(--primary-orange);
+        color: var(--white);
+        padding: 8px 20px;
+        border-radius: 20px;
+        font-weight: bold;
+        font-size: 14px;
+      }
+
+      .pricing-card h3 {
+        font-size: 28px;
+        color: var(--dark-blue);
+        margin-bottom: 10px;
+      }
+
+      .size {
+        font-size: 20px;
+        color: var(--gray-medium);
+        margin-bottom: 20px;
+      }
+
+      .price {
+        font-size: 48px;
+        font-weight: bold;
+        color: var(--dark-text);
+        margin-bottom: 10px;
+      }
+
+      .savings {
+        background: var(--success-green);
+        color: var(--white);
+        padding: 5px 15px;
+        border-radius: 15px;
+        display: inline-block;
+        font-size: 16px;
+        font-weight: bold;
+        margin-bottom: 15px;
+      }
+
+      .ideal-for {
+        color: var(--primary-blue);
+        font-size: 18px;
+        font-weight: bold;
+        margin-bottom: 20px;
+      }
+
+      .pricing-features {
+        list-style: none;
+        margin: 25px 0;
+      }
+
+      .pricing-features li {
+        padding: 10px 0;
+        color: var(--gray-dark);
+        font-size: 16px;
+        position: relative;
+        padding-right: 25px;
+      }
+
+      .pricing-features li::before {
+        content: "•";
+        position: absolute;
+        right: 0;
+        color: var(--primary-blue);
+        font-weight: bold;
+        font-size: 20px;
+      }
+
+      /* Savings Calculator Section */
+      .savings-calculator {
+        padding: 80px 20px;
+        background: var(--white);
+      }
+
+      .calculator-content {
+        max-width: 700px;
+        margin: 0 auto;
+        background: var(--light-bg);
+        padding: 50px;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      }
+
+      .calculator-title {
+        font-size: 32px;
+        color: var(--dark-blue);
+        margin-bottom: 30px;
+        text-align: center;
+      }
+
+      .calculator-form {
+        margin-bottom: 30px;
+      }
+
+      .form-group {
+        margin-bottom: 20px;
+      }
+
+      .form-label {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 8px;
+        color: var(--dark-text);
+        font-size: 16px;
+      }
+
+      .form-input,
+      .form-select {
+        width: 100%;
+        padding: 12px 15px;
+        border: 2px solid var(--gray-light);
+        border-radius: 8px;
+        font-size: 16px;
+        transition: border-color 0.3s ease;
+      }
+
+      .form-input:focus,
+      .form-select:focus {
+        outline: none;
+        border-color: var(--primary-orange);
+      }
+
+      .calculate-btn {
+        width: 100%;
+        padding: 15px;
+        background: var(--primary-blue);
+        color: var(--white);
+        border: none;
+        border-radius: 8px;
+        font-size: 18px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background 0.3s ease;
+      }
+
+      .calculate-btn:hover {
+        background: var(--dark-blue);
+      }
+
+      .calculator-result {
+        background: var(--white);
+        padding: 30px;
+        border-radius: 10px;
+        margin-top: 30px;
+        display: none;
+      }
+
+      .calculator-result.show {
+        display: block;
+      }
+
+      .result-item {
+        display: flex;
+        justify-content: space-between;
+        padding: 15px 0;
+        border-bottom: 1px solid var(--gray-light);
+        font-size: 18px;
+      }
+
+      .result-item:last-child {
+        border-bottom: none;
+      }
+
+      .result-label {
+        color: var(--gray-dark);
+        font-weight: 500;
+      }
+
+      .result-value {
+        color: var(--dark-blue);
+        font-weight: bold;
+      }
+
+      .savings-highlight {
+        background: var(--success-green);
+        color: var(--white);
+        padding: 20px;
+        border-radius: 8px;
+        text-align: center;
+        margin-top: 20px;
+        font-size: 24px;
+        font-weight: bold;
+      }
+
+      /* Order Form Section */
+      .order-section {
+        padding: 80px 20px;
+        background: var(--light-bg);
+      }
+
+      .order-content {
+        max-width: 700px;
+        margin: 0 auto;
+        background: var(--white);
+        padding: 50px;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      }
+
+      .order-title {
+        font-size: 32px;
+        color: var(--dark-blue);
+        margin-bottom: 15px;
+        text-align: center;
+      }
+
+      .order-subtitle {
+        text-align: center;
+        color: var(--gray-medium);
+        margin-bottom: 40px;
+        font-size: 16px;
+      }
+
+      .submit-btn {
+        width: 100%;
+        padding: 15px;
+        background: var(--primary-orange);
+        color: var(--white);
+        border: none;
+        border-radius: 8px;
+        font-size: 18px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background 0.3s ease;
+      }
+
+      .submit-btn:hover {
+        background: var(--dark-orange);
+      }
+
+      .success-message {
+        background: var(--success-green);
+        color: var(--white);
+        padding: 15px;
+        border-radius: 8px;
+        text-align: center;
+        margin-top: 20px;
+        display: none;
+      }
+
+      .success-message.show {
+        display: block;
+      }
+
+      /* Guarantee Section */
+      .guarantee {
+        padding: 80px 20px;
+        background: var(--light-bg);
+      }
+
+      .guarantee-content {
+        max-width: 900px;
+        margin: 0 auto;
+        text-align: center;
+        background: var(--white);
+        padding: 60px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      }
+
+      .guarantee-icon {
+        font-size: 80px;
+        margin-bottom: 20px;
+      }
+
+      .guarantee-content h2 {
+        font-size: 36px;
+        color: var(--dark-blue);
+        margin-bottom: 20px;
+      }
+
+      .guarantee-content p {
+        font-size: 18px;
+        color: var(--gray-dark);
+        line-height: 1.8;
+        margin-bottom: 30px;
+      }
+
+      .trust-elements {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        margin-top: 40px;
+      }
+
+      .trust-item {
+        background: var(--light-bg);
+        padding: 20px;
+        border-radius: 10px;
+        font-size: 16px;
+        color: var(--dark-text);
+        font-weight: 500;
+      }
+
+      .trust-item::before {
+        content: "✓";
+        color: var(--success-green);
+        font-weight: bold;
+        margin-left: 8px;
+        font-size: 18px;
+      }
+
+      /* Final CTA Section */
+      .final-cta {
+        padding: 80px 20px;
+        background: linear-gradient(
+          135deg,
+          var(--dark-blue) 0%,
+          var(--primary-blue) 100%
+        );
+        color: var(--white);
+        text-align: center;
+      }
+
+      .final-cta h2 {
+        font-size: 42px;
+        margin-bottom: 20px;
+      }
+
+      .final-cta p {
+        font-size: 20px;
+        margin-bottom: 35px;
+        opacity: 0.95;
+      }
+
+      .final-cta .btn {
+        font-size: 20px;
+        padding: 18px 45px;
+      }
+
+      .contact-info {
+        margin-top: 30px;
+        font-size: 22px;
+        font-weight: bold;
+      }
+
+      .contact-info a {
+        color: var(--primary-orange);
+        text-decoration: none;
+      }
+
+      /* Footer */
+      .footer {
+        background: var(--footer-dark);
+        color: var(--white);
+        padding: 60px 20px 30px;
+      }
+
+      .footer-content {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 40px;
+        max-width: 1200px;
+        margin: 0 auto 40px;
+      }
+
+      .footer-section h3 {
+        font-size: 20px;
+        margin-bottom: 20px;
+        color: var(--primary-orange);
+      }
+
+      .footer-section p,
+      .footer-section a {
+        color: rgba(255, 255, 255, 0.8);
+        font-size: 15px;
+        line-height: 1.8;
+        text-decoration: none;
+      }
+
+      .footer-section a:hover {
+        color: var(--primary-orange);
+      }
+
+      .footer-links {
+        list-style: none;
+      }
+
+      .footer-links li {
+        margin-bottom: 10px;
+      }
+
+      .copyright {
+        text-align: center;
+        padding-top: 30px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        color: rgba(255, 255, 255, 0.6);
+        font-size: 14px;
+      }
+
+      /* Responsive Design */
+      @media (min-width: 769px) {
+        .nav {
+          display: flex;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .header-content {
+          flex-direction: column;
+          gap: 15px;
+        }
+
+        .nav {
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 15px;
+        }
+
+        .hero-content {
+          grid-template-columns: 1fr;
+          gap: 30px;
+        }
+
+        .hero-text {
+          text-align: center;
+        }
+
+        .hero h1 {
+          font-size: 28px;
+        }
+
+        .hero p {
+          font-size: 16px;
+        }
+
+        .hero-buttons {
+          justify-content: center;
+        }
+
+        .section-title {
+          font-size: 28px;
+        }
+
+        .details-content {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+
+        .pricing-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .hero-buttons {
+          flex-direction: column;
+        }
+
+        .btn {
+          width: 100%;
+          text-align: center;
+        }
+
+        .hero-product-image {
+          max-width: 300px;
+        }
+
+        .details-product-image {
+          max-width: 280px;
+        }
+
+        .guarantee-content {
+          padding: 40px 20px;
+        }
+
+        .trust-elements {
+          grid-template-columns: 1fr;
+        }
+
+        .calculator-content,
+        .order-content {
+          padding: 30px 20px;
+        }
+
+        .footer-content {
+          grid-template-columns: 1fr;
+          gap: 30px;
+        }
+      }
+
+      /* Scroll animations */
+      .fade-in {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: all 0.6s ease;
+      }
+
+      .fade-in.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="header-content">
+        <div class="logo">Purina Kit &amp; Kaboodle</div>
+        <nav>
+          <ul class="nav">
+            <li><a href="#hero">الرئيسية</a></li>
+            <li><a href="#product">المنتج</a></li>
+            <li><a href="#pricing">الأسعار</a></li>
+            <li><a href="#order">الطلب</a></li>
+            <li><a href="#guarantee">الضمان</a></li>
+            <li><a href="#footer">تواصل معنا</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <div class="hero-text">
+          <div class="badge">أفضل قيمة!</div>
+          <h1>استثمار ذكي في صحة قطتك - وفر مالك ووقتك</h1>
+          <p>
+            حل عملي ومُجدي اقتصادياً لتغذية قطتك. Kit &amp; Kaboodle يوفر لك
+            جودة عالية بسعر تنافسي، مع توفير يصل إلى 33% عند شراء الحجم الكبير.
+            استثمر بذكاء.
+          </p>
+
+          <div class="hero-buttons">
+            <button class="btn btn-primary" onclick="scrollToSection('order')">
+              اطلب الآن
+            </button>
+            <button
+              class="btn btn-secondary"
+              onclick="scrollToSection('pricing')"
+            >
+              احسب التوفير
+            </button>
+          </div>
+        </div>
+
+        <div class="product-image-container">
+          <img
+            src="./piruna1.jpg "
+            alt="Purina Kit &amp; Kaboodle - طعام القطط الأصلي"
+            class="hero-product-image"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+      <div class="container">
+        <h2 class="section-title fade-in">
+          لماذا Kit &amp; Kaboodle حل عملي وذكي؟
+        </h2>
+        <div class="features-grid">
+          <div class="feature-card fade-in">
+            <div class="feature-icon">💰</div>
+            <h3>توفير مالي محسوب</h3>
+            <p>
+              وفر أكثر من 33% عند شراء الحجم الكبير - استثمار ذكي يقلل تكلفة
+              الكيلو بشكل ملموس
+            </p>
+          </div>
+          <div class="feature-card fade-in">
+            <div class="feature-icon">⏱️</div>
+            <h3>توفير الوقت والجهد</h3>
+            <p>
+              تخزين سهل لفترات طويلة، عبوات كبيرة تكفي لأشهر، تقليل مرات الشراء
+              المتكررة
+            </p>
+          </div>
+          <div class="feature-card fade-in">
+            <div class="feature-icon">✓</div>
+            <h3>موثوقية وجودة</h3>
+            <p>من Purina بخبرة 90+ عاماً - تغذية متوازنة 100% بمعايير عالمية</p>
+          </div>
+          <div class="feature-card fade-in">
+            <div class="feature-icon">🍗</div>
+            <h3>3 نكهات عملية</h3>
+            <p>
+              تنوع يناسب جميع القطط دون تعقيد - دواجن، كبد، وسمك في حبيبات جاهزة
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Details Section -->
+    <section class="product-details" id="product">
+      <div class="container">
+        <div class="details-content">
+          <div class="details-text fade-in">
+            <h2>الحل العملي لتغذية قطتك</h2>
+            <p>
+              Kit &amp; Kaboodle ليس مجرد طعام، بل استثمار ذكي في صحة حيوانك
+              الأليف. تركيبة علمية متوازنة 100% توفر كل ما تحتاجه قطتك من عناصر
+              غذائية، مع سهولة في التحضير والتخزين.
+            </p>
+            <ul class="benefits-list">
+              <li>
+                تغذية متوازنة تقلل الحاجة للمكملات الإضافية - توفير في التكاليف
+              </li>
+              <li>سهولة التخزين لفترات طويلة دون فقدان الجودة</li>
+              <li>حبيبات جاهزة للاستخدام الفوري - لا وقت مهدر</li>
+              <li>صُنع بمعايير Purina العالمية - موثوقية مُثبتة</li>
+              <li>3 نكهات متنوعة تقلل مشاكل رفض الطعام</li>
+            </ul>
+          </div>
+          <div class="details-image fade-in">
+            <img
+              src="photo_2025-11-10_21-18-53.jpg"
+              alt="Purina Kit &amp; Kaboodle - كيس طعام قطط بحجم كبير"
+              class="details-product-image"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+      <div class="container">
+        <h2 class="section-title fade-in">مقارنة الأسعار والتوفير</h2>
+        <div class="pricing-grid">
+          <!-- Small Size Card -->
+          <div class="pricing-card fade-in">
+            <h3>الحجم الصغير</h3>
+            <div class="size">2 كغ</div>
+            <div class="price">1,500 دج</div>
+            <div class="ideal-for">سعر الكيلو: 750 دج</div>
+            <ul class="pricing-features">
+              <li>مناسب للتجربة الأولى</li>
+              <li>يكفي حوالي أسبوعين (قطة واحدة)</li>
+              <li>سهل الحمل والتخزين</li>
+              <li>استثمار أولي منخفض</li>
+            </ul>
+            <button
+              class="btn btn-secondary"
+              onclick="scrollToSection('order')"
+            >
+              اطلب الآن
+            </button>
+          </div>
+
+          <!-- Large Size Card (Featured) -->
+          <div
+            class="pricing-card featured fade-in"
+            data-badge="الأكثر توفيراً - اختيار ذكي"
+          >
+            <h3>الحجم الكبير</h3>
+            <div class="size">20 كغ</div>
+            <div class="price">20,000 دج</div>
+            <div class="savings">وفر 5,000 دج (33% توفير)!</div>
+            <div class="ideal-for">سعر الكيلو: 1,000 دج فقط</div>
+            <ul class="pricing-features">
+              <li>توفير 250 دج لكل كيلو</li>
+              <li>يكفي عدة أشهر - تقليل مرات الشراء</li>
+              <li>مثالي لأصحاب القطط المتعددة</li>
+              <li>أفضل قيمة مقابل المال</li>
+            </ul>
+            <button class="btn btn-primary" onclick="scrollToSection('order')">
+              اطلب الآن
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Savings Calculator Section -->
+    <section class="savings-calculator">
+      <div class="container">
+        <div class="calculator-content fade-in">
+          <h2 class="calculator-title">احسب توفيرك المالي</h2>
+          <div class="calculator-form">
+            <div class="form-group">
+              <label class="form-label">اختر نوع المنتج:</label>
+              <select class="form-select" id="calc-product-type">
+                <option value="small">كيس صغير - 2 كغ</option>
+                <option value="large">كيس كبير - 20 كغ</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">عدد الأكياس:</label>
+              <input
+                type="number"
+                class="form-input"
+                id="calc-quantity"
+                min="1"
+                value="1"
+              />
+            </div>
+            <button class="calculate-btn" onclick="calculateSavings()">
+              احسب التوفير
+            </button>
+          </div>
+          <div class="calculator-result" id="calc-result">
+            <div class="result-item">
+              <span class="result-label">التكلفة الإجمالية:</span>
+              <span class="result-value" id="total-cost">0 دج</span>
+            </div>
+            <div class="result-item">
+              <span class="result-label">سعر الكيلو الواحد:</span>
+              <span class="result-value" id="price-per-kg">0 دج</span>
+            </div>
+            <div class="result-item">
+              <span class="result-label">الوزن الإجمالي:</span>
+              <span class="result-value" id="total-weight">0 كغ</span>
+            </div>
+            <div class="savings-highlight" id="savings-highlight"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Order Form Section -->
+    <section class="order-section" id="order">
+      <div class="container">
+        <div class="order-content fade-in">
+          <h2 class="order-title">اطلب الآن</h2>
+          <p class="order-subtitle">املأ النموذج وسنتواصل معك في أقرب وقت</p>
+          <form id="order-form" onsubmit="handleOrderSubmit(event)">
+            <div class="form-group">
+              <label class="form-label">الاسم الكامل:</label>
+              <input type="text" class="form-input" id="full-name" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label">رقم الهاتف:</label>
+              <input type="tel" class="form-input" id="phone" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label">الولاية:</label>
+              <input type="text" class="form-input" id="wilaya" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label">البلدية:</label>
+              <input type="text" class="form-input" id="commune" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label">نوع المنتج:</label>
+              <select class="form-select" id="product-type" required>
+                <option value="">اختر الحجم</option>
+                <option value="2kg">كيس صغير - 2 كغ (1,500 دج)</option>
+                <option value="20kg">كيس كبير - 20 كغ (20,000 دج)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">عدد الأكياس:</label>
+              <input
+                type="number"
+                class="form-input"
+                id="quantity"
+                min="1"
+                value="1"
+                required
+              />
+            </div>
+            <button type="submit" class="submit-btn">إرسال الطلب</button>
+          </form>
+          <div class="success-message" id="success-message">
+            ✓ تم إرسال طلبك بنجاح! سنتواصل معك قريباً.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guarantee Section -->
+    <section class="guarantee" id="guarantee">
+      <div class="container">
+        <div class="guarantee-content fade-in">
+          <div class="guarantee-icon">🛡️</div>
+          <h2>ضمان الجودة 100%</h2>
+          <p>
+            استثمارك محمي. نضمن جودة المنتج 100% مع حق الاسترجاع الكامل خلال 30
+            يوماً إذا لم تكن راضياً. لا مخاطرة، فقط جودة مضمونة.
+          </p>
+          <div class="trust-elements">
+            <div class="trust-item">منتج أصلي 100% من Purina</div>
+            <div class="trust-item">
+              أكثر من 90 عاماً من الخبرة والثقة العالمية
+            </div>
+            <div class="trust-item">معايير جودة صارمة ومُراقبة</div>
+            <div class="trust-item">حق الاسترجاع خلال 30 يوماً</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Purina Kit &amp; Kaboodle</h3>
+            <p>
+              الحل العملي والذكي لتغذية قطتك. جودة عالية، أسعار تنافسية، وتوفير
+              حقيقي. استثمر بذكاء في صحة حيوانك الأليف.
+            </p>
+          </div>
+          <div class="footer-section">
+            <h3>روابط سريعة</h3>
+            <ul class="footer-links">
+              <li><a href="#hero">الرئيسية</a></li>
+              <li><a href="#product">المنتج</a></li>
+              <li><a href="#pricing">الأسعار</a></li>
+              <li><a href="#order">الطلب</a></li>
+              <li><a href="#guarantee">الضمان</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h3>تواصل معنا</h3>
+            <p>الهاتف: 0123-456-789</p>
+            <p>البريد: info@purina-dz.com</p>
+            <p>العنوان: الجزائر العاصمة</p>
+          </div>
+        </div>
+        <div class="copyright">
+          © 2025 Purina Kit &amp; Kaboodle. جميع الحقوق محفوظة.
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Scroll to section functionality
+      function scrollToSection(sectionId) {
+        const section = document.getElementById(sectionId);
+        if (section) {
+          section.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      }
+
+      // Calculate savings function
+      function calculateSavings() {
+        const productType = document.getElementById("calc-product-type").value;
+        const quantity = parseInt(
+          document.getElementById("calc-quantity").value
+        );
+
+        let pricePerUnit, weight, pricePerKg;
+
+        if (productType === "small") {
+          pricePerUnit = 1500;
+          weight = 2;
+          pricePerKg = 750;
+        } else {
+          pricePerUnit = 20000;
+          weight = 20;
+          pricePerKg = 1000;
+        }
+
+        const totalCost = pricePerUnit * quantity;
+        const totalWeight = weight * quantity;
+
+        // Calculate savings if buying large
+        let savingsText = "";
+        if (productType === "small") {
+          const equivalentLargePrice = (totalWeight / 20) * 20000;
+          const savings = totalCost - equivalentLargePrice;
+          savingsText = `لو اشتريت الحجم الكبير بدلاً، ستوفر ${Math.abs(
+            savings
+          ).toFixed(0)} دج!`;
+        } else {
+          const equivalentSmallPrice = (totalWeight / 2) * 1500;
+          const savings = equivalentSmallPrice - totalCost;
+          savingsText = `أنت توفر ${savings.toFixed(
+            0
+          )} دج مقارنة بشراء الحجم الصغير!`;
+        }
+
+        // Display results
+        document.getElementById("total-cost").textContent =
+          totalCost.toLocaleString() + " دج";
+        document.getElementById("price-per-kg").textContent =
+          pricePerKg.toLocaleString() + " دج";
+        document.getElementById("total-weight").textContent =
+          totalWeight + " كغ";
+        document.getElementById("savings-highlight").textContent = savingsText;
+        document.getElementById("calc-result").classList.add("show");
+      }
+
+      // Handle order form submission
+      function handleOrderSubmit(event) {
+        event.preventDefault();
+
+        const fullName = document.getElementById("full-name").value;
+        const phone = document.getElementById("phone").value;
+        const wilaya = document.getElementById("wilaya").value;
+        const commune = document.getElementById("commune").value;
+        const productType = document.getElementById("product-type").value;
+        const quantity = document.getElementById("quantity").value;
+
+        // Show success message
+        document.getElementById("success-message").classList.add("show");
+
+        // Reset form
+        document.getElementById("order-form").reset();
+
+        // Hide success message after 5 seconds
+        setTimeout(() => {
+          document.getElementById("success-message").classList.remove("show");
+        }, 5000);
+      }
+
+      // Fade-in animation on scroll
+      function handleScrollAnimation() {
+        const elements = document.querySelectorAll(".fade-in");
+        const windowHeight = window.innerHeight;
+
+        elements.forEach((element) => {
+          const elementTop = element.getBoundingClientRect().top;
+          const elementVisible = 150;
+
+          if (elementTop < windowHeight - elementVisible) {
+            element.classList.add("visible");
+          }
+        });
+      }
+
+      // Run on scroll and load
+      window.addEventListener("scroll", handleScrollAnimation);
+      window.addEventListener("load", handleScrollAnimation);
+
+      // Initial check
+      handleScrollAnimation();
+    </script>
+  </body>
+</html>
